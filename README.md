@@ -10,6 +10,7 @@ DevOps Engineer with 2+ years of experience working with **AWS, Azure, Docker, K
 
 * AWS
 * Azure
+* Gcp
 
 **🔄 CI/CD**
 
