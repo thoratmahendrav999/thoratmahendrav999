@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mahendra Thorat
 
-## DevOps Engineer | 2+ Years of Experience
+## DevOps Engineer | 3+ Years of Experience
 
 DevOps Engineer with 2+ years of experience working with **AWS, Azure, Docker, Kubernetes, Jenkins, Terraform, GitHub Actions, and CI/CD automation**. Experienced in cloud infrastructure, containerization, deployment automation, monitoring, troubleshooting, and Infrastructure as Code.
 
