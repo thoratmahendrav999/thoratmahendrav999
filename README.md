@@ -62,7 +62,7 @@ DevOps Engineer with 3+ years of experience working with **AWS, Azure, Docker, K
 * Worked with AWS EKS and Azure AKS environments.
 * Troubleshot CI/CD and Kubernetes deployment issues.
 
- 2.AWS Infrastructure Automation with Terraform
+ ### 2.AWS Infrastructure Automation with Terraform
 
 **Technology:**AWS,Terraform,Jenkins, EC2, VPC, IAM, S3, ECR, EKS
 
