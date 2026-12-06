@@ -62,30 +62,9 @@ DevOps Engineer with 2+ years of experience working with **AWS, Azure, Docker, K
 * Worked with AWS EKS and Azure AKS environments.
 * Troubleshot CI/CD and Kubernetes deployment issues.
 
----
+ 3. AWS Infrastructure Automation with Terraform
 
-#### 2. CI/CD Pipeline for SaaS Application
-
-**Technology:** GitHub, Jenkins, Docker, AWS ECR, Amazon EKS
-
-**Architecture:**
-
-`GitHub → Jenkins → Build/Test → Docker → AWS ECR → Amazon EKS`
-
-**Key Contributions:**
-
-* Created Jenkins CI/CD pipelines.
-* Automated application build and test processes.
-* Built and managed Docker images.
-* Pushed container images to AWS ECR.
-* Automated Kubernetes application deployment.
-* Troubleshot pipeline and deployment failures.
-
----
-
-#### 3. AWS Infrastructure Automation with Terraform
-
-**Technology:** Terraform, AWS, EC2, VPC, IAM, S3, ECR, EKS
+**Technology:**AWS,Terraform,Jenkins, EC2, VPC, IAM, S3, ECR, EKS
 
 **Key Contributions:**
 
